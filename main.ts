@@ -6,7 +6,9 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
-const WORD = "Circlebacker";
+const WORD = "Circlebacker"; // The boss who never decides today — only ever
+// says "let's circle back". Funny on its own, true of a universal boss
+// habit, and fresh next to clichés like "micromanager".
 
 // Validation matching the gate: one word, 1-30 chars, letters only.
 if (!/^[A-Za-z]+$/.test(WORD) || WORD.length < 1 || WORD.length > 30) {
